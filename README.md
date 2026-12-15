@@ -211,5 +211,5 @@ repo.
 <p align="center">
   <b>Stop guessing. Install founder-stack and ask your hardest business question.</b><br>
   <code>/plugin install founder-stack --marketplace ajstars1/founder-stack</code><br><br>
-  MIT licensed · built by <a href="https://github.com/ajstars1">Ayush Jamwal</a> · if it helps, a ⭐ helps other founders find it
+  MIT licensed · built by <a href="https://ajstars.in">Ayush Jamwal</a> · if it helps, a ⭐ helps other founders find it
 </p>
